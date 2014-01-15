@@ -75,7 +75,7 @@ Download all the files provided either on GitHub or on the official Mods Site pa
 
 ## 3. Install the plugin
 
-Open your Admin Control Panel and, within the Plugins section, **Install & Activate** MyGoogle+ Connect. An attempt to edit header_welcomeblock_guest template will be made in order to add the login button. Modified themes **may not be modified** by the search and replace routines. In this case, read the [extended documentation][2] to know how to manually add the login button.
+Open your Admin Control Panel and, within the Plugins section, **Install & Activate** MyGoogle+ Connect. An attempt to edit header_welcomeblock_guest template will be made in order to add the login button. Modified themes **may not be modified** by the search and replace routines.
 
 ## 4. Configure the plugin
 
@@ -91,7 +91,7 @@ Open [Google+ Developers][1], open your application and open the **Credentials**
 
 You will need to paste them into MyGoogle+ Connect settings placed into your Admin Control Panel settings pane.
 
-![](http://f.cl.ly/items/392p3X3X2L2y2y043G2H/Schermata%2004-2456400%20alle%2018.42.30%20copia.png)
+![](http://i.share.pho.to/dcf98ce2_o.png)
 
 And you're done. Now you can use MyGoogle+ Connect to login and register through Google+!
 
