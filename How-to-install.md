@@ -55,7 +55,6 @@ Everything is explained below.
 #### Application type
 This must be set to **Web Application**.
 
-
 #### Authorized Javascript origins
 This must be filled with your fully qualified domain name (eg.: http://www.example.com). Note that https **is not required**
 
@@ -68,6 +67,12 @@ MyGoogle+ Connect may redirect to 3 different and unique URLs. So, you must add 
 - http://www.example.com/usercp.php?action=mygpconnect
 
 Adapt them to your real domain name, and save.
+
+### 4. Activate Google+ API
+
+Go in the **APIs & auth** panel, **APIs** section and disable everything. Once you have all set to off, enable **Google+ API**. You should have something like this:
+
+![](http://i.share.pho.to/a6ef75ca_o.png)
 
 ## 2. Upload files
 
