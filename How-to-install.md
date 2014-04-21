@@ -13,42 +13,37 @@ First of all you need to create a Google+ application with some basic configurat
 
 Open [this link][1] and click on **Create project**.
 
-![](http://i.share.pho.to/a6460463_o.png)
+![](http://i.imgur.com/dDGmv8E.png)
 
-You will be asked to confirm your account through either a phone call or a SMS if you haven't done it yet.
-
-![](http://i.share.pho.to/073683a5_o.png)
-
-And you will be asked to enter some basic stuff like this:
-
-![](http://i.share.pho.to/cde448a0_o.png)
-
-Just fill them with what you like.
+You will be asked to confirm your account through either a phone call or a SMS if you haven't done it yet. Fill the popup with your project's name (can be anything) and with a unique string which works as an identifier (can be anything too).
 
 ### 2. Create API Key
 
-Now it's time to edit some funny stuff. Under the **APIs & auth** group, open the **Credentials** panel. Click on **Create new key** in the **Public access API** section, the one placed at the very bottom of the screen.
+Now it's time to edit some funny stuff. Under the **APIs & auth** group, open the **Credentials** panel.
 
-![](http://i.share.pho.to/c626d528_o.png)
-![](http://i.share.pho.to/0a84c4c6_o.png)
+![](http://i.imgur.com/DlUx7KE.png)
+
+Click on **Create new key** in the **Public access API** section, the one placed at the very bottom of the screen.
+
+![](http://i.imgur.com/o7T2uGG.png)
 
 You will be asked to pick up a flow. Choose **Server key**.
 
-![](http://i.share.pho.to/c62f1256_o.png)
+![](http://i.imgur.com/C9rb7VK.png)
 
-Then it's time to skip the following "allowed IPs" step. You don't really need anything in that field, so when you see it, just click on **Create**, like in the following picture.
+Skip the following "allowed IPs" step. You don't really need anything in that field, so when you see it, just click on **Create**, like in the following picture.
 
-![](http://i.share.pho.to/15989104_o.png)
+![](http://i.imgur.com/cM210Ts.png)
 
 ### 3. Create a client ID
 
 Now that you have set up a API Key, you must set up a client ID as well. In the same **Credentials** panel, scroll up until you find the **OAuth** section and click on **Create new client ID**.
 
-![](http://i.share.pho.to/55e4bfc0_o.png)
+![](http://i.imgur.com/dxJwbFv.png)
 
 A popup will appear asking you a couple of things.
 
-![](http://i.share.pho.to/aed501aa_o.png)
+![](http://i.imgur.com/6mqcCsE.png)
 
 Everything is explained below.
 
@@ -70,9 +65,13 @@ Adapt them to your real domain name, and save.
 
 ### 4. Activate Google+ API
 
-Go in the **APIs & auth** panel, **APIs** section and disable everything. Once you have all set to off, enable **Google+ API**. You should have something like this:
+Go in the **APIs & auth** panel, **APIs** section.
 
-![](http://i.share.pho.to/a6ef75ca_o.png)
+![](http://i.imgur.com/azbEeS0.png)
+
+Disable everything by clicking once on every "on" switcher. Once you have all set to "off", enable **Google+ API**. You should have something like this:
+
+![](http://i.imgur.com/vZXN8gy.png)
 
 ## 2. Upload files
 
@@ -92,13 +91,9 @@ This means you haven't configured the client ID, the client secret or the API Ke
 
 Open [Google+ Developers][1], open your application and open the **Credentials** pane. Pick up the Client ID, the Client Secret and the API Key you have created in the steps above.
 
-![](http://i.share.pho.to/93da2d6d_o.png)
+![](http://i.imgur.com/uhmZr1E.png)
 
-You will need to paste them into MyGoogle+ Connect settings placed into your Admin Control Panel settings pane.
-
-![](http://i.share.pho.to/dcf98ce2_o.png)
-
-And you're done. Now you can use MyGoogle+ Connect to login and register through Google+!
+You will need to paste them into MyGoogle+ Connect settings placed into your Admin Control Panel settings pane, and you've done. Now you can use MyGoogle+ Connect to login and register through Google+!
 
 [1]: https://cloud.google.com/console/project
 [3]: https://github.com/frostschutz/PluginLibrary
