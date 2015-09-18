@@ -1,6 +1,6 @@
 ## Requirements
 
-* MyBB, of course. MyGoogle+ Connect works only with 1.6.x MyBB installations.
+* MyBB, of course. MyGoogle+ Connect works only with 1.6.x and 1.8.x MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyGoogle+ Connect be installed on your board
 * [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server
 * 10 minutes of your time
